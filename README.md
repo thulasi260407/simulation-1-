@@ -1,24 +1,19 @@
-# surface-modeling-2
-## **Aim**
-
-To create a 3D model of a circular wheel with a central hub using sketching and revolve (Shaft) operations in CATIA 3DEXPERIENCE.
-
-## **Procedure**
-
-1. Open CATIA 3DEXPERIENCE and select **Part Design**.
-2. Select the **XY plane** and enter the Sketcher workbench.
-3. Draw the cross-sectional profile of the wheel using the Line and Arc tools.
-4. Create a centre line as the axis of revolution.
-5. Apply the required dimensions and constraints.
-6. Exit the Sketcher workbench.
-7. Select the **Shaft (Revolve)** command.
-8. Select the centre line as the rotation axis.
-9. Set the rotation angle to **360°** and click OK.
-10. Create the central hole using the **Pocket** command.
-11. Apply the required fillets and chamfers.
-12. Save the final 3D model.
-
-## **Result**
-
-Thus, the given 3D wheel model was successfully created using CATIA 3DEXPERIENCE.
-<img width="1600" height="986" alt="image" src="https://github.com/user-attachments/assets/383d7b34-6bd1-472c-a1cd-7f45e2b2a5fe" />
+#simulation 1 
+Aim
+To perform structural analysis of a rectangular beam and obtain the Von Mises stress distribution using CATIA 3DEXPERIENCE.
+Procedure
+1. Open CATIA 3DEXPERIENCE.
+2. Create a rectangular beam using Sketch and Pad.
+3. Assign the required material to the beam.
+4. Open the Structural Analysis workbench.
+5. Create a new static structural analysis case.
+6. Apply a Fixed Support at one end of the beam.
+7. Apply the required force at the opposite end.
+8. Generate the mesh using the Mesh option.
+9. Run the simulation using the Simulate command.
+10. Select Results → Contour Plot → Von Mises Stress.
+11. Observe the stress distribution using the colour contour.
+12. Save the analysis results.
+Result
+Thus, the structural analysis of the rectangular beam was successfully performed, and the Von Mises stress distribution was obtained using CATIA 3DEXPERIENCE.
+<img width="1600" height="995" alt="720349c7-3c0a-484c-b55e-255fbfa915de" src="https://github.com/user-attachments/assets/3d08b0a1-6458-47c7-8400-9b646f788e1a" />
